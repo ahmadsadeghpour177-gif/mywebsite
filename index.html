@@ -1,137 +1,31 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#030713">
-<title>Mobile SITeL | راه‌های ارتباطی</title>
-<style>
-*{box-sizing:border-box}
-:root{color-scheme:dark}
-body{
-  margin:0;
-  font-family:Tahoma,Arial,sans-serif;
-  color:#fff;
-  background:
-    radial-gradient(ellipse at 50% 15%,#102e55 0%,#050b19 48%,#01030a 100%);
-  min-height:100vh;
-}
-main{
-  max-width:620px;
-  margin:auto;
-  padding:35px 20px 30px;
-}
-header{text-align:center;margin-bottom:30px}
-.brand{
-  direction:ltr;
-  display:flex;
-  align-items:baseline;
-  justify-content:center;
-  gap:12px;
-  margin:10px 0 22px;
-  font-weight:bold;
-}
-.mobile{font-size:clamp(25px,6vw,36px);font-weight:400}
-.sitel{font-size:clamp(54px,13vw,82px);letter-spacing:1px}
-.red-i{color:#f20d35}
-h1{font-size:clamp(20px,5vw,27px);line-height:1.8;margin:8px 0}
-.tagline{color:#42d9ff;font-size:17px;line-height:2;margin:12px 0}
-.card{
-  display:flex;
-  align-items:center;
-  gap:16px;
-  min-height:100px;
-  padding:18px;
-  margin:16px 0;
-  border:1px solid #168bff;
-  border-radius:25px;
-  background:linear-gradient(110deg,#07172b,#08101e);
-  box-shadow:0 0 12px #007bff40,inset 0 0 14px #006cff18;
-  text-decoration:none;
-  color:white;
-  transition:transform .18s,border-color .18s;
-}
-.card:active{transform:scale(.98)}
-.card:hover{border-color:#36e5ff}
-.symbol{
-  flex:0 0 62px;
-  width:62px;height:62px;
-  display:grid;place-items:center;
-  border-radius:18px;
-  background:#0b2b50;
-  color:#4de5ff;
-  font-size:32px;font-weight:bold;
-  direction:ltr;
-}
-.info{min-width:0;flex:1}
-.info strong{display:block;font-size:20px;margin-bottom:9px}
-.info span{display:block;font-size:15px;color:#c6d8f0;overflow-wrap:anywhere;direction:ltr;text-align:right}
-.phone{border-color:#39e7ff}
-.phone .symbol{font-size:31px}
-.phone .info span{direction:rtl;text-align:right}
-footer{text-align:center;color:#9bb1ce;font-size:13px;padding:24px 0 8px}
-footer b{color:#48dcff}
-@media(max-width:380px){
- main{padding:25px 13px}
- .card{padding:14px;gap:12px}
- .symbol{flex-basis:52px;width:52px;height:52px}
- .info strong{font-size:18px}
- .info span{font-size:13px}
-}
-</style>
-</head>
-<body>
-<main>
-<header>
-  <div class="brand">
-    <span class="mobile">mobile</span>
-    <span class="sitel">S<span class="red-i">i</span>TeL</span>
-  </div>
-  <h1>فروش تلفن همراه و لوازم جانبی</h1>
-  <p class="tagline">هدف ما کمک به انتخاب درست برای شماست</p>
-</header>
-
-<a class="card phone" href="tel:09375954522">
-  <div class="symbol">☎</div>
-  <div class="info">
-    <strong>تماس مستقیم با ما</strong>
-    <span>09375954522 · برای تماس لمس کنید</span>
-  </div>
-</a>
-
-<a class="card" href="https://instagram.com/mobile.sitel" target="_blank" rel="noopener">
-  <div class="symbol">◎</div>
-  <div class="info">
-    <strong>اینستاگرام</strong>
-    <span>@mobile.sitel</span>
-  </div>
+<a class="card" href="https://www.instagram.com/mobile.sitel/" target="_blank" rel="noopener">
+  <span class="symbol">◎</span>
+  <span class="info">
+    <div class="name">اینستاگرام</div>
+    <div class="detail">@mobile.sitel</div>
+  </span>
 </a>
 
 <a class="card" href="https://t.me/Ahmad_sadeghpour" target="_blank" rel="noopener">
-  <div class="symbol">➤</div>
-  <div class="info">
-    <strong>تلگرام</strong>
-    <span>@Ahmad_sadeghpour</span>
-  </div>
+  <span class="symbol">➤</span>
+  <span class="info">
+    <div class="name">تلگرام</div>
+    <div class="detail">@Ahmad_sadeghpour</div>
+  </span>
 </a>
 
 <a class="card" href="https://wa.me/message/EUWTZM7M25LYA1" target="_blank" rel="noopener">
-  <div class="symbol">◉</div>
-  <div class="info">
-    <strong>واتساپ</strong>
-    <span>ارسال پیام به فروشگاه</span>
-  </div>
+  <span class="symbol">◉</span>
+  <span class="info">
+    <div class="name">واتساپ</div>
+    <div class="detail">ارسال پیام به فروشگاه</div>
+  </span>
 </a>
 
 <a class="card" href="https://web.bale.ai/ahmad_sadeghpour" target="_blank" rel="noopener">
-  <div class="symbol">ب</div>
-  <div class="info">
-    <strong>بله</strong>
-    <span>ahmad_sadeghpour</span>
-  </div>
+  <span class="symbol">ب</span>
+  <span class="info">
+    <div class="name">بله</div>
+    <div class="detail">ahmad_sadeghpour</div>
+  </span>
 </a>
-
-<footer>SITeL · <b>همراه شما در انتخاب درست</b></footer>
-</main>
-</body>
-</html>
